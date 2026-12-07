@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![LeetCode Stats](https://jacoblin.cool)](https://leetcode.com/Lucifer819)
+[![LeetCode Stats](https://YOUR-STATS-SERVICE-URL/Lucifer819)](https://leetcode.com/Lucifer819)
 
 <!--
 **Akshit819/Akshit819** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
